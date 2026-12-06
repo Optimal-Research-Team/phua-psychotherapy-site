@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Page not found · Dr. Peter Phua, MD, CCFP</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0A2540">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230A2540'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-family='Inter,Helvetica,Arial,sans-serif' font-weight='600' font-size='17' fill='%23FFFFFF'%3EP%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="/assets/fonts/inter-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'Inter';font-style:normal;font-weight:400 600;font-display:swap;src:url(/assets/fonts/inter-normal-latin.woff2) format('woff2')}
+
+:root{
+  --ink:#0A2540;
+  --ink-2:#425466;
+  --muted:#5F6B7D;
+  --rule:#E3E8EE;
+  --band:#F6F9FC;
+  --blue:#0B5CAD;
+  --blue-dark:#084A8C;
+  --notice-bg:#FFF8E5;
+  --notice-line:#E6C36A;
+  --notice-ink:#7A4F00;
+  --sans:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+  --wrap:760px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.6 var(--sans);
+  font-feature-settings:'kern','calt';-webkit-font-smoothing:antialiased}
+::selection{background:#CFE1F5;color:var(--ink)}
+a{color:var(--blue);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px}
+a:hover{color:var(--blue-dark);text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 20px}
+
+/* name bar */
+.bar{background:var(--ink);color:#fff;padding:14px 0 15px;padding-top:max(14px,env(safe-area-inset-top))}
+.bar .wrap{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:2px 20px}
+.bar p{margin:0}
+.bar .name{font-size:17px;font-weight:600;line-height:1.35}
+.bar .unit{font-size:14px;line-height:1.35;color:#C3CEDB}
+
+main.wrap{padding-top:32px;padding-bottom:8px}
+@media (min-width:880px){main.wrap{padding-top:44px}}
+h1{margin:0 0 20px;font-size:clamp(26px,5.2vw,32px);line-height:1.2;font-weight:600;letter-spacing:-.012em}
+h2{margin:40px 0 12px;font-size:20px;line-height:1.3;font-weight:600;letter-spacing:-.006em}
+p{margin:0 0 14px}
+
+/* notice */
+.notice{display:flex;gap:12px;align-items:flex-start;margin:0 0 24px;padding:14px 16px;
+  background:var(--notice-bg);border:1px solid var(--notice-line);border-radius:4px}
+.notice svg{flex:none;margin-top:3px}
+.notice p{margin:0;font-size:16px;line-height:1.5;color:var(--ink)}
+.notice strong{font-weight:600}
+
+/* service table */
+.info{width:100%;margin:0;border-collapse:collapse;border-top:1px solid var(--rule)}
+.info th,.info td{padding:12px 0;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top;font-size:16px;line-height:1.5}
+.info th{width:34%;padding-right:16px;font-weight:600;color:var(--ink)}
+.info td{color:var(--ink)}
+@media (max-width:479px){
+  .info th,.info td{display:block;width:auto;padding:0}
+  .info tr{display:block;padding:12px 0;border-bottom:1px solid var(--rule)}
+  .info th,.info td{border-bottom:0}
+  .info th{margin-bottom:2px}
+}
+
+/* appointment steps */
+.steps{margin:0;padding:0 0 0 22px}
+.steps li{margin:0 0 12px;padding-left:4px;color:var(--ink-2)}
+.steps li::marker{font-weight:600;color:var(--ink)}
+.steps strong{font-weight:600;color:var(--ink)}
+
+/* referral */
+.status{margin:0 0 14px}
+.status strong{font-weight:600}
+.download{display:inline-flex;align-items:center;gap:10px;margin:6px 0 8px;padding:12px 18px;min-height:44px;
+  background:var(--blue);color:#fff;border-radius:4px;font-size:16px;font-weight:600;line-height:1.3;text-decoration:none}
+.download:hover{background:var(--blue-dark);color:#fff}
+.download svg{flex:none}
+.fileinfo{display:block;font-size:14px;color:var(--notice-ink)}
+
+a[href^="tel:"]{white-space:nowrap}
+
+footer{margin-top:48px;background:var(--band);border-top:1px solid var(--rule);
+  padding:20px 0 calc(28px + env(safe-area-inset-bottom));font-size:14px;line-height:1.6;color:var(--muted)}
+footer p{margin:0}
+.nw{white-space:nowrap}
+</style>
+</head>
+<body>
+<header class="bar">
+  <div class="wrap">
+    <p class="name">Dr. Peter Phua, MD, CCFP</p>
+    <p class="unit">Psychotherapy · Toronto, Ontario</p>
+  </div>
+</header>
+<main class="wrap">
+  <h1>Page not found</h1>
+  <p>The page you were looking for isn’t here. Go to the <a href="/">practice information page</a>.</p>
+</main>
+<footer>
+  <div class="wrap">
+    <p>Dr. Peter Phua, MD, CCFP · <span class="nw">Toronto, Ontario</span></p>
+  </div>
+</footer>
+</body>
+</html>
