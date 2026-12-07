@@ -5,107 +5,50 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Page not found · Dr. Peter Phua, MD, CCFP</title>
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#0A2540">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230A2540'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-family='Inter,Helvetica,Arial,sans-serif' font-weight='600' font-size='17' fill='%23FFFFFF'%3EP%3C/text%3E%3C/svg%3E">
-<link rel="preload" href="/assets/fonts/inter-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="theme-color" content="#17193C">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2317193C'/%3E%3Ccircle cx='16' cy='20' r='8' fill='%23FCD650'/%3E%3Crect y='20' width='32' height='12' fill='%2317193C'/%3E%3Crect x='5' y='20' width='22' height='2' rx='1' fill='%23F26B2C'/%3E%3C/svg%3E">
+<link rel="preload" href="/assets/fonts/fraunces-soft-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+@font-face{font-family:'Fraunces Soft';font-style:normal;font-weight:400 700;font-display:swap;src:url(/assets/fonts/fraunces-soft-latin.woff2) format('woff2')}
 @font-face{font-family:'Inter';font-style:normal;font-weight:400 600;font-display:swap;src:url(/assets/fonts/inter-normal-latin.woff2) format('woff2')}
-
-:root{
-  --ink:#0A2540;
-  --ink-2:#425466;
-  --muted:#5F6B7D;
-  --rule:#E3E8EE;
-  --band:#F6F9FC;
-  --blue:#0B5CAD;
-  --blue-dark:#084A8C;
-  --notice-bg:#FFF8E5;
-  --notice-line:#E6C36A;
-  --notice-ink:#7A4F00;
-  --sans:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
-  --wrap:760px;
-}
+:root{--night:#17193C;--indigo:#1F224B;--violet:#41438C;--orange:#F26B2C;--orange-hi:#FF8448;--sun:#FCD650;--on-dark:#C9C4E8;
+  --serif:'Fraunces Soft',Georgia,serif;--sans:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;--ease:cubic-bezier(.16,1,.3,1)}
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
-body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.6 var(--sans);
-  font-feature-settings:'kern','calt';-webkit-font-smoothing:antialiased}
-::selection{background:#CFE1F5;color:var(--ink)}
-a{color:var(--blue);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px}
-a:hover{color:var(--blue-dark);text-decoration-thickness:2px}
-:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
-
-.wrap{max-width:var(--wrap);margin:0 auto;padding:0 20px}
-
-/* name bar */
-.bar{background:var(--ink);color:#fff;padding:14px 0 15px;padding-top:max(14px,env(safe-area-inset-top))}
-.bar .wrap{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:2px 20px}
-.bar p{margin:0}
-.bar .name{font-size:17px;font-weight:600;line-height:1.35}
-.bar .unit{font-size:14px;line-height:1.35;color:#C3CEDB}
-
-main.wrap{padding-top:32px;padding-bottom:8px}
-@media (min-width:880px){main.wrap{padding-top:44px}}
-h1{margin:0 0 20px;font-size:clamp(26px,5.2vw,32px);line-height:1.2;font-weight:600;letter-spacing:-.012em}
-h2{margin:40px 0 12px;font-size:20px;line-height:1.3;font-weight:600;letter-spacing:-.006em}
-p{margin:0 0 14px}
-
-/* notice */
-.notice{display:flex;gap:12px;align-items:flex-start;margin:0 0 24px;padding:14px 16px;
-  background:var(--notice-bg);border:1px solid var(--notice-line);border-radius:4px}
-.notice svg{flex:none;margin-top:3px}
-.notice p{margin:0;font-size:16px;line-height:1.5;color:var(--ink)}
-.notice strong{font-weight:600}
-
-/* service table */
-.info{width:100%;margin:0;border-collapse:collapse;border-top:1px solid var(--rule)}
-.info th,.info td{padding:12px 0;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top;font-size:16px;line-height:1.5}
-.info th{width:34%;padding-right:16px;font-weight:600;color:var(--ink)}
-.info td{color:var(--ink)}
-@media (max-width:479px){
-  .info th,.info td{display:block;width:auto;padding:0}
-  .info tr{display:block;padding:12px 0;border-bottom:1px solid var(--rule)}
-  .info th,.info td{border-bottom:0}
-  .info th{margin-bottom:2px}
-}
-
-/* appointment steps */
-.steps{margin:0;padding:0 0 0 22px}
-.steps li{margin:0 0 12px;padding-left:4px;color:var(--ink-2)}
-.steps li::marker{font-weight:600;color:var(--ink)}
-.steps strong{font-weight:600;color:var(--ink)}
-
-/* referral */
-.status{margin:0 0 14px}
-.status strong{font-weight:600}
-.download{display:inline-flex;align-items:center;gap:10px;margin:6px 0 8px;padding:12px 18px;min-height:44px;
-  background:var(--blue);color:#fff;border-radius:4px;font-size:16px;font-weight:600;line-height:1.3;text-decoration:none}
-.download:hover{background:var(--blue-dark);color:#fff}
-.download svg{flex:none}
-.fileinfo{display:block;font-size:14px;color:var(--notice-ink)}
-
-a[href^="tel:"]{white-space:nowrap}
-
-footer{margin-top:48px;background:var(--band);border-top:1px solid var(--rule);
-  padding:20px 0 calc(28px + env(safe-area-inset-bottom));font-size:14px;line-height:1.6;color:var(--muted)}
-footer p{margin:0}
-.nw{white-space:nowrap}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;background:var(--night)}
+body{margin:0;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;background:var(--night);color:#fff;
+  font:400 17px/1.6 var(--sans);font-feature-settings:'kern','calt','cv11';-webkit-font-smoothing:antialiased}
+::selection{background:var(--sun);color:var(--indigo)}
+:focus-visible{outline:2px solid var(--sun);outline-offset:3px;border-radius:6px}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left));padding-right:max(20px,env(safe-area-inset-right))}
+@media (min-width:720px){.wrap{padding-left:32px;padding-right:32px}}
+.page{position:relative;isolation:isolate;flex:1;display:flex;flex-direction:column;overflow:hidden}
+.art{position:absolute;inset:auto 0 0 0;width:100%;height:58%;object-fit:cover;object-position:70% 100%;z-index:-2}
+.page::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(23,25,60,1) 0,rgba(23,25,60,.7) 45%,rgba(23,25,60,0) 75%)}
+.top{padding-top:max(18px,env(safe-area-inset-top));padding-bottom:18px}
+@media (min-width:960px){.top{padding-top:26px}}
+.mark{display:inline-flex;align-items:baseline;gap:10px;color:#fff;text-decoration:none}
+.mark b{font:600 21px/1.2 var(--serif);letter-spacing:-.01em}
+.mark span{font-size:13.5px;color:var(--on-dark)}
+main{padding-top:48px;padding-bottom:48px}
+@media (min-width:960px){main{padding-top:96px}}
+h1{margin:0;font:500 clamp(35px,1.2rem + 4.4vw,60px)/1.04 var(--serif);letter-spacing:-.018em;text-wrap:balance}
+p{margin:18px 0 0;max-width:30em;color:#E6E3F5}
+.btn{display:inline-flex;align-items:center;min-height:50px;margin-top:28px;padding:13px 22px;border-radius:6px;background:var(--orange);color:var(--indigo);
+  font:600 16px/1.2 var(--sans);text-decoration:none;transition:background-color .2s var(--ease)}
+.btn:hover{background:var(--orange-hi)}
 </style>
 </head>
 <body>
-<header class="bar">
-  <div class="wrap">
-    <p class="name">Dr. Peter Phua, MD, CCFP</p>
-    <p class="unit">Psychotherapy · Toronto, Ontario</p>
-  </div>
-</header>
-<main class="wrap">
-  <h1>Page not found</h1>
-  <p>The page you were looking for isn’t here. Go to the <a href="/">practice information page</a>.</p>
-</main>
-<footer>
-  <div class="wrap">
-    <p>Dr. Peter Phua, MD, CCFP · <span class="nw">Toronto, Ontario</span></p>
-  </div>
-</footer>
+<div class="page">
+  <img class="art" src="/assets/dawn.svg" alt="" width="1600" height="1000">
+  <header class="top wrap">
+    <a class="mark" href="/"><b>Dr. Peter Phua</b><span>MD, CCFP</span></a>
+  </header>
+  <main class="wrap">
+    <h1>Page not found</h1>
+    <p>The page you were looking for isn’t here. The practice information, referral form and contact details are on the main page.</p>
+    <a class="btn" href="/">Go to the main page</a>
+  </main>
+</div>
 </body>
 </html>
